@@ -324,3 +324,12 @@ a:hover { color: var(--azm-brown-d); }
 .grey-bg-3 .contact__form-input input,
 .grey-bg-3 .contact__form-input textarea,
 .grey-bg-3 .contact__form-input .nice-select { background: #fff; border-color: #EADFCB; }
+
+/* real photos: keep fixed frames */
+.about__thumb-2 img { width: 401px; height: 570px; object-fit: cover; }
+.about__thumb-1 img { width: 241px; height: 280px; object-fit: cover; }
+.about__thumb-1.text-end img { height: 200px; }
+.course__thumb img { width: 100%; aspect-ratio: 640 / 440; object-fit: cover; }
+@media (max-width: 575px) {
+  .about__thumb-2 img, .about__thumb-1 img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+}
