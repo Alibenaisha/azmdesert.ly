@@ -35,7 +35,7 @@
 | `FTP_SERVER` | `ftp.azmdesert.ly` | نعم |
 | `FTP_USERNAME` | اسم مستخدم FTP | نعم |
 | `FTP_PASSWORD` | كلمة مرور FTP | نعم |
-| `FTP_SERVER_DIR` | `./public_html/` (الافتراضي) — يجب أن ينتهي بـ `/` | لا |
+| `FTP_SERVER_DIR` | `./` (الافتراضي = جذر حساب FTP، وهو مجلد الموقع في هذه الاستضافة) — يجب أن ينتهي بـ `/` | لا |
 | `FTP_PORT` | `21` (الافتراضي) | لا |
 | `FTP_PROTOCOL` | `ftp` أو `ftps` (الافتراضي `ftp`) | لا |
 
