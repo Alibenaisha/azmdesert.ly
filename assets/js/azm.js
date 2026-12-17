@@ -3,7 +3,7 @@
 	"use strict";
 
 	// WhatsApp number that receives the form messages (temporary — replace with the real one)
-	var WA_NUMBER = '218910000000';
+	var WA_NUMBER = '218936266183';
 
 	// current year in footer
 	$('.js-year').text(new Date().getFullYear());
